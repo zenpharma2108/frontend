@@ -1,4 +1,4 @@
-# Stages 1: Build
+# Stage 1: Builds
 FROM node:22-alpine AS builder
 WORKDIR /app
 COPY package*.json ./
